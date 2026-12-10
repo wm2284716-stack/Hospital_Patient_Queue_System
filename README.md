@@ -1,4 +1,9 @@
 👋 Hello, I am Wafaa Mahmoud Nashaat, a second-year student at the Faculty of Computers and Information Technology, interested in programming, data structures and algorithms, and software development in C++.
+Team Members:
+- Wafaa Mahmoud Nashaat (ID: 25030304) - Team Leader
+- Shahd Mahmoud Elsayed (ID: 25030258)
+- Tahany Gamal Abdlaziz (ID: 25030200)
+- Hanan Gamal Abdlaziz (ID: 25030201).
 🏥 Hospital Patient Queue System Project:
 It is a C++ application designed to organize patient flow in hospital clinics, serve urgent cases ahead of normal cases while preserving first-come, first-served (FIFO) order for normal arrivals, and store patient records dynamically without fixed limits like traditional arrays.
 🧩 Key Components and How It Works:
@@ -10,3 +15,6 @@ It is a C++ application designed to organize patient flow in hospital clinics, s
 🖥️ Development Environment: Visual Studio
 📂 GitHub Repository:
 Hospital_Patient_Queue_System
+How to Run the Project:
+1. Open the project in Visual Studio (or create a C++ Console Project and add all `.h` and `.cpp` files).
+2. Build and run the application.
